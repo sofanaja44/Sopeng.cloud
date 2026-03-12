@@ -1,0 +1,375 @@
+{
+  "sourceHtml": "kuramanime.html",
+  "page": {
+    "title": "Kuramanime - Portal Download dan Streaming Anime Subtitle Indonesia",
+    "url": "https://v17.kuramanime.ink"
+  },
+  "sections": [
+    {
+      "title": "Sedang Tayang",
+      "viewAllUrl": "https://v17.kuramanime.ink/quick/ongoing?order_by=updated",
+      "itemsCount": 6,
+      "items": [
+        {
+          "title": "Koala Enikki",
+          "url": "https://v17.kuramanime.ink/anime/4201/koala-enikki/episode/24",
+          "poster": "https://r2.nyomo.my.id/images/20251023-1761217668-4bef8d86-2462-438e-b94d-93575a484d42.jpeg",
+          "episodeInfo": "Ep 24 / ?",
+          "tags": [
+            "ONA",
+            "WEB-DL"
+          ],
+          "pinIcons": [
+            "fa fa-fire"
+          ]
+        },
+        {
+          "title": "Wei Miao Rensheng",
+          "url": "https://v17.kuramanime.ink/anime/4313/wei-miao-rensheng/episode/20",
+          "poster": "https://r2.nyomo.my.id/images/20260130-1769750026-214937a0-94d3-4a73-b840-a7ad415b3119.jpg",
+          "episodeInfo": "Ep 20 / 36",
+          "tags": [
+            "ONA",
+            "WEB-DL"
+          ],
+          "pinIcons": [
+            "fa fa-fire"
+          ]
+        },
+        {
+          "title": "Long Po Jiutian",
+          "url": "https://v17.kuramanime.ink/anime/4677/long-po-jiutian/episode/12",
+          "poster": "https://r2.nyomo.my.id/images/20260215-1771138235-f085a099-6a7d-4e5a-8ae3-0b14d16964f9.jpg",
+          "episodeInfo": "Ep 12 / 40",
+          "tags": [
+            "ONA",
+            "WEB-DL"
+          ],
+          "pinIcons": [
+            "fa fa-fire"
+          ]
+        },
+        {
+          "title": "Shen Mu 3rd Season",
+          "url": "https://v17.kuramanime.ink/anime/3909/shen-mu-3rd-season/episode/33",
+          "poster": "https://r2.nyomo.my.id/images/20250808-1754653785-e51e9408-5258-4f60-996e-13dbbf996289.jpeg",
+          "episodeInfo": "Ep 33 / ?",
+          "tags": [
+            "ONA",
+            "WEB-DL"
+          ],
+          "pinIcons": [
+            "fa fa-fire"
+          ]
+        },
+        {
+          "title": "Shixiong A Shixiong 2nd Season",
+          "url": "https://v17.kuramanime.ink/anime/2442/shixiong-a-shixiong-2nd-season/episode/119",
+          "poster": "https://r2.nyomo.my.id/images/20251127-1764222887-d0d1d30c-f951-402c-bde9-ff5a4ac2decf.",
+          "episodeInfo": "Ep 119 / 130",
+          "tags": [
+            "ONA",
+            "WEB-DL"
+          ],
+          "pinIcons": [
+            "fa fa-fire"
+          ]
+        },
+        {
+          "title": "Jian Lai 2nd Season",
+          "url": "https://v17.kuramanime.ink/anime/4539/jian-lai-2nd-season/episode/14",
+          "poster": "https://r2.nyomo.my.id/images/20260115-1768447631-bd22c152-98ed-46d7-991d-04c2acd901a3.jpg",
+          "episodeInfo": "Ep 14 / 26",
+          "tags": [
+            "ONA",
+            "WEB-DL"
+          ],
+          "pinIcons": [
+            "fa fa-fire"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Selesai Tayang",
+      "viewAllUrl": "https://v17.kuramanime.ink/quick/finished?order_by=updated",
+      "itemsCount": 6,
+      "items": [
+        {
+          "title": "Wujin Shenyu",
+          "url": "https://v17.kuramanime.ink/anime/3120/wujin-shenyu",
+          "poster": "https://r2.nyomo.my.id/images/20260310-1773121795-11a7c0e4-e95f-4d8d-9d76-d5ac82557627.jpg",
+          "episodeInfo": "6.76",
+          "tags": [
+            "ONA",
+            "WEB-DL"
+          ],
+          "pinIcons": []
+        },
+        {
+          "title": "No Game No Life",
+          "url": "https://v17.kuramanime.ink/anime/4463/no-game-no-life",
+          "poster": "https://r2.nyomo.my.id/images/20251215-1765783607-b9bee793-3bcb-4a48-a197-7b3db1a43d8c.jpeg",
+          "episodeInfo": "8.04",
+          "tags": [
+            "TV",
+            "BD"
+          ],
+          "pinIcons": []
+        },
+        {
+          "title": "No Game No Life: Zero - Manner Movie",
+          "url": "https://v17.kuramanime.ink/anime/4467/no-game-no-life-zero-manner-movie",
+          "poster": "https://r2.nyomo.my.id/images/20251215-1765784395-6445513a-fe13-456f-86d2-5e181d3412db.jpeg",
+          "episodeInfo": "6.78",
+          "tags": [
+            "Special",
+            "BD"
+          ],
+          "pinIcons": []
+        },
+        {
+          "title": "No Game No Life Specials",
+          "url": "https://v17.kuramanime.ink/anime/4464/no-game-no-life-specials",
+          "poster": "https://r2.nyomo.my.id/images/20251215-1765783643-a8aca953-69e7-4871-bf6c-752ee60aa134.jpeg",
+          "episodeInfo": "6.77",
+          "tags": [
+            "Special",
+            "BD"
+          ],
+          "pinIcons": []
+        },
+        {
+          "title": "Satsuriku Tenshi Jibril PV",
+          "url": "https://v17.kuramanime.ink/anime/4465/satsuriku-tenshi-jibril-pv",
+          "poster": "https://r2.nyomo.my.id/images/20251215-1765783978-19be9cae-e95e-45cf-9e55-64caecb37cce.jpeg",
+          "episodeInfo": "5.54",
+          "tags": [
+            "PV",
+            "BD"
+          ],
+          "pinIcons": []
+        },
+        {
+          "title": "Chaofan Jinhua",
+          "url": "https://v17.kuramanime.ink/anime/4538/chaofan-jinhua",
+          "poster": "https://r2.nyomo.my.id/images/20260311-1773215713-caefb69e-8f2d-421f-9802-fae6ac3ac0b9.jpg",
+          "episodeInfo": "?",
+          "tags": [
+            "ONA",
+            "WEB-DL"
+          ],
+          "pinIcons": []
+        }
+      ]
+    },
+    {
+      "title": "Film Layar Lebar",
+      "viewAllUrl": "https://v17.kuramanime.ink/quick/movie?order_by=updated",
+      "itemsCount": 6,
+      "items": [
+        {
+          "title": "Hotarubi no Mori e",
+          "url": "https://v17.kuramanime.ink/anime/4753/hotarubi-no-mori-e",
+          "poster": "https://r2.nyomo.my.id/images/20260304-1772611017-c7192faf-6fd8-4578-ab64-bc1b1d69f2a2.jpg",
+          "episodeInfo": "8.26",
+          "tags": [
+            "Movie",
+            "BD"
+          ],
+          "pinIcons": []
+        },
+        {
+          "title": "No Game No Life: Zero",
+          "url": "https://v17.kuramanime.ink/anime/4466/no-game-no-life-zero",
+          "poster": "https://r2.nyomo.my.id/images/20251215-1765784248-63771e52-d888-4c99-a3c3-b33946bcb225.jpeg",
+          "episodeInfo": "8.16",
+          "tags": [
+            "Movie",
+            "BD"
+          ],
+          "pinIcons": []
+        },
+        {
+          "title": "Hibike! Euphonium: Ensemble Contest-hen",
+          "url": "https://v17.kuramanime.ink/anime/4708/hibike-euphonium-ensemble-contest-hen",
+          "poster": "https://r2.nyomo.my.id/images/20260226-1772084590-4c59d602-4934-4051-831a-4583af966eb4.jpg",
+          "episodeInfo": "7.69",
+          "tags": [
+            "Movie",
+            "BD"
+          ],
+          "pinIcons": []
+        },
+        {
+          "title": "Hibike! Euphonium Movie 3: Chikai no Finale",
+          "url": "https://v17.kuramanime.ink/anime/4707/hibike-euphonium-movie-3-chikai-no-finale",
+          "poster": "https://r2.nyomo.my.id/images/20260226-1772084038-32107f6d-4ce0-422c-8e0d-30d5bf29c680.jpg",
+          "episodeInfo": "7.77",
+          "tags": [
+            "Movie",
+            "BD"
+          ],
+          "pinIcons": []
+        },
+        {
+          "title": "Liz to Aoi Tori",
+          "url": "https://v17.kuramanime.ink/anime/2225/liz-to-aoi-tori",
+          "poster": "https://r2.nyomo.my.id/images/20260226-1772084477-66f55de3-cfb3-4af5-a0f6-e7d1946d101b.jpg",
+          "episodeInfo": "8.22",
+          "tags": [
+            "Movie",
+            "BD"
+          ],
+          "pinIcons": []
+        },
+        {
+          "title": "Hibike! Euphonium Movie 2: Todoketai Melody",
+          "url": "https://v17.kuramanime.ink/anime/4703/hibike-euphonium-movie-2-todoketai-melody",
+          "poster": "https://r2.nyomo.my.id/images/20260226-1772083741-accec642-1f5e-40f5-898e-4c38748fa1d2.jpg",
+          "episodeInfo": "7.87",
+          "tags": [
+            "Movie",
+            "BD"
+          ],
+          "pinIcons": []
+        }
+      ]
+    }
+  ],
+  "topViewedThisSeason": [
+    {
+      "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+      "url": "https://v17.kuramanime.ink/anime/4470/jujutsu-kaisen-shimetsu-kaiyuu-zenpen",
+      "poster": "https://r2.nyomo.my.id/images/20251218-1765996558-717d9973-36b3-45bd-b7d4-5571391f2bfb.jpeg",
+      "score": "8.59"
+    },
+    {
+      "title": "Yuusha Party wo Oidasareta Kiyoubinbou",
+      "url": "https://v17.kuramanime.ink/anime/4495/yuusha-party-wo-oidasareta-kiyoubinbou",
+      "poster": "https://r2.nyomo.my.id/images/20251218-1766000155-7d291a96-c56b-4c05-81b3-a466a0224470.jpeg",
+      "score": "6.69"
+    },
+    {
+      "title": "Kizoku Tensei: Megumareta Umare kara Saikyou no Chikara wo Eru",
+      "url": "https://v17.kuramanime.ink/anime/4500/kizoku-tensei-megumareta-umare-kara-saikyou-no-chikara-wo-eru",
+      "poster": "https://r2.nyomo.my.id/images/20251218-1766000694-e19cb2b9-8361-4631-b111-99752c25830b.jpeg",
+      "score": "6.38"
+    },
+    {
+      "title": "Ichigo Aika: Zatsu de Namaiki na Imouto to Warikirenai Ani",
+      "url": "https://v17.kuramanime.ink/anime/4542/ichigo-aika-zatsu-de-namaiki-na-imouto-to-warikirenai-ani",
+      "poster": "https://r2.nyomo.my.id/images/20251227-1766831028-d417fcd7-0472-4426-af8e-a2c24eb5a817.jpeg",
+      "score": "5.91"
+    },
+    {
+      "title": "Jigokuraku 2nd Season",
+      "url": "https://v17.kuramanime.ink/anime/4469/jigokuraku-2nd-season",
+      "poster": "https://r2.nyomo.my.id/images/20251218-1765996196-6cba3798-50e5-413f-891a-b0d8b8d06ae7.jpeg",
+      "score": "8.17"
+    }
+  ],
+  "latestEpisodeComments": [
+    {
+      "title": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni",
+      "url": "https://v17.kuramanime.ink/anime/4512/okiraku-ryoushu-no-tanoshii-ryouchi-bouei-seisankei-majutsu-de-na-mo-naki-mura-wo-saikyou-no-jousai-toshi-ni/episode/10",
+      "episode": "Episode 10",
+      "activity": "(Dikomentari 2 jam yang lalu oleh Liscia Elfrieden)",
+      "tags": [
+        "TV",
+        "HD"
+      ]
+    },
+    {
+      "title": "Kizoku Tensei: Megumareta Umare kara Saikyou no Chikara wo Eru",
+      "url": "https://v17.kuramanime.ink/anime/4500/kizoku-tensei-megumareta-umare-kara-saikyou-no-chikara-wo-eru/episode/10",
+      "episode": "Episode 10",
+      "activity": "(Dibalas 3 jam yang lalu oleh Hyuga Hinata)",
+      "tags": [
+        "TV",
+        "HD"
+      ]
+    },
+    {
+      "title": "Seihantai na Kimi to Boku",
+      "url": "https://v17.kuramanime.ink/anime/4484/seihantai-na-kimi-to-boku/episode/9",
+      "episode": "Episode 9",
+      "activity": "(Dikomentari 5 jam yang lalu oleh Josee)",
+      "tags": [
+        "TV",
+        "HD"
+      ]
+    },
+    {
+      "title": "29-sai Dokushin Chuuken Boukensha no Nichijou",
+      "url": "https://v17.kuramanime.ink/anime/4518/29-sai-dokushin-chuuken-boukensha-no-nichijou/episode/10",
+      "episode": "Episode 10",
+      "activity": "(Dikomentari 8 jam yang lalu oleh Hyuga Hinata)",
+      "tags": [
+        "TV",
+        "HD"
+      ]
+    },
+    {
+      "title": "Yuusha Party wo Oidasareta Kiyoubinbou",
+      "url": "https://v17.kuramanime.ink/anime/4495/yuusha-party-wo-oidasareta-kiyoubinbou/episode/11",
+      "episode": "Episode 11",
+      "activity": "(Dikomentari 8 jam yang lalu oleh Uzumaki Naruto)",
+      "tags": [
+        "TV",
+        "HD"
+      ]
+    },
+    {
+      "title": "Hibike! Euphonium Movie 1: Kitauji Koukou Suisougaku-bu e Youkoso",
+      "url": "https://v17.kuramanime.ink/anime/4702/hibike-euphonium-movie-1-kitauji-koukou-suisougaku-bu-e-youkoso",
+      "episode": "7.61",
+      "activity": "(Dikomentari 2 jam yang lalu oleh Amakawa Haruto)",
+      "tags": [
+        "Movie",
+        "BD"
+      ]
+    },
+    {
+      "title": "Wu Dong Qian Kun 6th Season",
+      "url": "https://v17.kuramanime.ink/anime/4357/wu-dong-qian-kun-6th-season",
+      "episode": "7.86",
+      "activity": "(Dibalas 10 jam yang lalu oleh Sora)",
+      "tags": [
+        "ONA",
+        "WEB-DL"
+      ]
+    },
+    {
+      "title": "Yuusha Party wo Oidasareta Kiyoubinbou",
+      "url": "https://v17.kuramanime.ink/anime/4495/yuusha-party-wo-oidasareta-kiyoubinbou",
+      "episode": "6.69",
+      "activity": "(Dikomentari 22 jam yang lalu oleh Edward Elric)",
+      "tags": [
+        "TV",
+        "HD"
+      ]
+    },
+    {
+      "title": "Wujin Shenyu",
+      "url": "https://v17.kuramanime.ink/anime/3120/wujin-shenyu",
+      "episode": "6.76",
+      "activity": "(Dibalas 1 hari yang lalu oleh Sora)",
+      "tags": [
+        "ONA",
+        "WEB-DL"
+      ]
+    },
+    {
+      "title": "MyGO!!!!! Member no Nichijou",
+      "url": "https://v17.kuramanime.ink/anime/4006/mygo-member-no-nichijou",
+      "episode": "6.53",
+      "activity": "(Dikomentari 1 hari yang lalu oleh Kirigaya Kazuto)",
+      "tags": [
+        "ONA",
+        "WEB-DL"
+      ]
+    }
+  ],
+  "parsedAt": "2026-03-12T13:03:16.151Z"
+}

@@ -1,0 +1,106 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model Anime {
+  id          Int               @id @default(autoincrement())
+  externalId  Int?              @unique
+  slug        String            @unique
+  title       String
+  synopsis    String?
+  rating      Float?
+  status      String?
+  type        String?
+  season      String?
+  studio      String?
+  country     String?
+  sourceUrl   String?           @unique
+  bannerUrl   String?
+  posterUrl   String?
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+  episodes    Episode[]
+  genres      AnimeGenre[]
+  homeItems   HomeSectionItem[]
+
+  @@index([title])
+}
+
+model Genre {
+  id     Int         @id @default(autoincrement())
+  slug   String      @unique
+  name   String      @unique
+  animes AnimeGenre[]
+}
+
+model AnimeGenre {
+  animeId Int
+  genreId Int
+  anime   Anime @relation(fields: [animeId], references: [id], onDelete: Cascade)
+  genre   Genre @relation(fields: [genreId], references: [id], onDelete: Cascade)
+
+  @@id([animeId, genreId])
+}
+
+model Episode {
+  id          Int            @id @default(autoincrement())
+  animeId     Int
+  number      String?
+  title       String?
+  watchPageUrl String        @unique
+  sourceUrl   String?
+  publishedAt String?
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+  anime       Anime          @relation(fields: [animeId], references: [id], onDelete: Cascade)
+  streams     StreamLink[]
+  downloads   DownloadLink[]
+
+  @@index([animeId])
+}
+
+model StreamLink {
+  id         Int      @id @default(autoincrement())
+  episodeId  Int
+  provider   String?
+  quality    String?
+  url        String
+  createdAt  DateTime @default(now())
+  episode    Episode  @relation(fields: [episodeId], references: [id], onDelete: Cascade)
+
+  @@unique([episodeId, url])
+}
+
+model DownloadLink {
+  id         Int      @id @default(autoincrement())
+  episodeId  Int
+  provider   String?
+  quality    String?
+  url        String
+  createdAt  DateTime @default(now())
+  episode    Episode  @relation(fields: [episodeId], references: [id], onDelete: Cascade)
+
+  @@unique([episodeId, url])
+}
+
+model HomeSectionItem {
+  id         Int      @id @default(autoincrement())
+  section    String
+  position   Int
+  viewAllUrl String?
+  scrapedAt  DateTime @default(now())
+  animeId    Int
+  anime      Anime    @relation(fields: [animeId], references: [id], onDelete: Cascade)
+
+  @@index([section])
+  @@index([position])
+}
